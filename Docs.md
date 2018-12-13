@@ -1,0 +1,1 @@
+Github dökümanları aşağıdadır.
